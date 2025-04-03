@@ -63,7 +63,7 @@ Specificity in prompts significantly improves code quality by eliminating uncert
 
 This approach extends to naming conventions, coding standards, and architectural patterns. Specify whether the code should follow functional or object-oriented methodologies, indicate preferred design patterns, and clarify whether performance or readability should be prioritized.
 
-## Regenerate Rather Than Fix
+## Regenerate Rather Than Rollback
 
 When encountering issues with generated code, complete regeneration of the problematic parts often gives us much better results compared to incremental fixes. This method originates from how LLMs interpret context and produce responses.
 
