@@ -1,4 +1,4 @@
-Authors: Gurunandan S
+Authors: [Gurunandan S](https://github.com/nndn)
 
 Potpie's SWE-bench agent resolves **63% (189/300)** of issues on SWE-bench Lite using **Claude Opus 4.5** as the underlying model. 
 
